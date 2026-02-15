@@ -1,0 +1,63 @@
+[
+  {
+    "intent": "search_wikipedia",
+    "examples": [
+      "tell me about Python",
+      "who is Elon Musk",
+      "search for Albert Einstein"
+    ]
+  },
+  {
+    "intent": "play_music",
+    "examples": [
+      "play music",
+      "I want to hear a song",
+      "play a song"
+    ]
+  },
+  {
+    "intent": "open_youtube",
+    "examples": [
+      "open YouTube",
+      "start YouTube",
+      "launch YouTube"
+    ]
+  },
+  {
+    "intent": "hello",
+    "examples":[
+      "hello",
+      "hey there"
+    ]
+  },
+  {
+    "intent": "greetings",
+    "examples":[
+      "How r u",
+      "Hey, how are you?",  
+      "What's up?"
+    ]
+  },
+  {
+    "intent": "morning",
+    "examples":[
+      "Good morning",
+      "morning"
+    ]
+  },
+  {
+    "intent": "evening",
+    "examples": [  
+      "Good evening",
+      "evening"
+    ]
+  },
+  {
+    "intent": "exit",
+    "examples": [
+      "exit",
+      "quit",
+      "good bye"
+    ]
+  }
+]
